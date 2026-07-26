@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a class="logo" href="#home">MyProfile</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-content">
+      <div>
+        <p class="eyebrow">STUDENT • LEARNER • CREATOR</p>
+        <h1>Hello, I’m <span>Your Name</span>.</h1>
+        <p class="intro">
+          I enjoy learning mathematics, science, coding, and building useful projects.
+          This is my first personal website published with GitHub Pages.
+        </p>
+        <div class="button-group">
+          <a class="button primary" href="#projects">View My Projects</a>
+          <button class="button secondary" id="welcomeButton">Click for a Welcome</button>
+        </div>
+        <p id="welcomeMessage" class="message" aria-live="polite"></p>
+      </div>
+
+      <div class="profile-card">
+        <div class="avatar">YN</div>
+        <h2>Your Name</h2>
+        <p>Student and Future Engineer</p>
+        <div class="quick-facts">
+          <span>📍 California</span>
+          <span>📚 Grade 8</span>
+          <span>💻 Learning JavaScript</span>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <p class="section-label">ABOUT ME</p>
+      <h2>A little about who I am</h2>
+      <p>
+        I am a curious student who enjoys solving problems and learning how technology
+        works. My current goals are to improve my coding skills, complete research
+        projects, and share my work online.
+      </p>
+    </section>
+
+    <section id="skills" class="section alternate">
+      <p class="section-label">MY SKILLS</p>
+      <h2>What I am learning</h2>
+      <div class="card-grid">
+        <article class="info-card">
+          <h3>Mathematics</h3>
+          <p>Algebra, geometry, trigonometry, graphs, and problem solving.</p>
+        </article>
+        <article class="info-card">
+          <h3>Science</h3>
+          <p>Physics, biology, experiments, data collection, and research writing.</p>
+        </article>
+        <article class="info-card">
+          <h3>Coding</h3>
+          <p>HTML, CSS, JavaScript, Python, and interactive web projects.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <p class="section-label">PROJECTS</p>
+      <h2>Some work I am proud of</h2>
+      <div class="card-grid">
+        <article class="project-card">
+          <span class="project-number">01</span>
+          <h3>Science Fair Study</h3>
+          <p>I collected data, created graphs, and explained my conclusion.</p>
+        </article>
+        <article class="project-card">
+          <span class="project-number">02</span>
+          <h3>Interactive Math Tool</h3>
+          <p>I created a webpage that helps students practice mathematics.</p>
+        </article>
+        <article class="project-card">
+          <span class="project-number">03</span>
+          <h3>Python Data Project</h3>
+          <p>I used Python to organize data and calculate summary statistics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="section-label">CONTACT</p>
+      <h2>Let’s connect</h2>
+      <p>
+        Replace the sample address below with a school-safe contact method.
+        Do not publish private information such as your home address or phone number.
+      </p>
+      <a class="button primary" href="mailto:student@example.com">student@example.com</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name. Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
